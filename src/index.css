@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    font-family: "DM Sans", "Manrope", system-ui, -apple-system, sans-serif;
+    color: #111111;
+    background-color: #ffffff;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
